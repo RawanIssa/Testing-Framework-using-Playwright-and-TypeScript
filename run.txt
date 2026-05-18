@@ -1,0 +1,13 @@
+npm install -D @types/node
+
+npx playwright test
+- runs firefox and chrome 
+
+
+npx playwright test --ui 
+UI mode : 
+Step-by-step execution
+Clicking
+Typing
+Navigation
+Test results visually
